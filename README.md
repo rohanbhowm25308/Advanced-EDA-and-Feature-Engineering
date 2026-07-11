@@ -170,7 +170,7 @@ Advanced-EDA-Feature-Engineering/
 
 ### Rohan Bhowmik
 
-Aspiring Data Scientist | AI/ML Enthusiast | Full-Stack Developer
+Aspiring Data Scientist | AI/ML Enthusiast | Web Developer
 
 Passionate about leveraging Data Science, Artificial Intelligence, and Machine Learning to solve real-world business problems and create impactful solutions.
 
